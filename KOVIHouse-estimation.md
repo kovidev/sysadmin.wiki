@@ -16,7 +16,7 @@
 
 ## 결론
 
-협의를 거처 일정을 재산정하였으면 결과는 아래 그림과 같습니다.
+협의를 거처 일정을 재산정하였으며 결과는 아래 그림과 같습니다.
 
 ![Timeline](https://trello-attachments.s3.amazonaws.com/5806c38c4223d96ea7c5dc58/5840eb1434b8852d942e9e79/cddf4b5924dc25487d36f7b5cbb4047e/timeline.png)
 
