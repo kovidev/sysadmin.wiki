@@ -1,4 +1,4 @@
-# Windows 설치 USB 생성 방법
+# Windows 7 설치 USB 생성 방법
 
 - 4GB 이상의 USB 메모리스틱을 준비합니다.
 - [Windows USB/DVD Download Tool](http://wudt.codeplex.com/)을 설치합니다.
