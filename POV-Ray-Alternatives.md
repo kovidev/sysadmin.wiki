@@ -1,6 +1,6 @@
 # 목적
 
-코비아키3는 고품질 렌더링 이미지를 생성하기 위해 [POV-Ray](http://www.povray.org/)라는 서드파티 프로그램에 의존합니다.
+코비아키3는 [고품질 렌더링 이미지를 생성](https://www.kovi.com/lecture/manual_a3_pop.asp?c=09&s=01)하기 위해 [POV-Ray](http://www.povray.org/)라는 서드파티 프로그램에 의존합니다.
 
 이 문서는 더 나은 고품질 렌더링 이미지를 만드는 POV-Ray 대체재를 소개하고 그로 인해 기대되는 효과와 한계를 설명합니다.
 
